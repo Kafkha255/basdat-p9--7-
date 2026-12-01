@@ -53,7 +53,7 @@ basdat-p9-7/
 │   ├── 01_read_daftar_reservasi.png
 │   ├── 02_create_form_reservasi.png
 │   ├── 03_read_setelah_tambah_reservasi.png
-│   └── ...
+│   └── ....
 │
 ├── source code web/
 │   ├── db.example.php
