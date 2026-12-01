@@ -47,7 +47,7 @@ basdat-p9-7/
 │   └── charging_station_db.sql
 │
 ├── dokumentasi singkat/
-│   └── Proyek Kel 7 Basis Data P9_Sistem Informasi dan Pengelolaan Charging Station Kendaraan Listrik di IPB University.pdf
+│   └── Dokumentasi Singkat Kel 7 Basis Data P9_Sistem Informasi dan Pengelolaan Charging Station Kendaraan Listrik di IPB University.pdf
 │
 ├── screenshots/
 │   ├── 01_read_daftar_reservasi.png
